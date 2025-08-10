@@ -1,0 +1,410 @@
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    width: 100%;    
+}
+
+
+
+#header{
+    gap: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 80px;
+    background: #1C1E53;
+    z-index: 999;
+    position: static;
+    top: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+}
+
+#header ul{
+    position: relative;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#header ul li a{
+    text-decoration: none;
+    width: 20px;
+    height: 5px;
+    transition: 0.3s;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+ color: #BBBBCB;
+}
+#header li a:hover,
+#header li a.active{
+    color: #FFFFFF;
+    background: #1C1E53;
+    
+}
+
+#header ul li{
+    position: relative;
+    list-style: none;
+    padding: 0 20px;
+}
+
+#header ul li a:hover{
+    transform: scale(1.5);
+    background: #1C1E53;
+    color: #FFFFFF;
+}
+
+#header li a.active::after,
+#header li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background:#f7f6f9;
+    bottom: -2px;
+    left: 20px;
+    position: absolute;
+
+}
+
+#header ul li button{
+    padding: 10px 25px;
+    background: #1C1E53;
+    color: #FFF;
+    font-family: Poppins;
+font-weight: 500;
+border-radius: 55px;
+align-items: center;
+padding-top: -4px;
+border: 2px solid #BBBBCB;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+}
+
+#header ul li button:hover{
+    background: #e7a412;
+    color: black;
+    transition: 0.3s;
+    box-shadow: 0px 5px 5px rgb(69, 54, 54);
+}
+
+
+
+
+
+
+
+
+
+#what{
+    padding-top: 200px;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 80px;
+    background: #F4F6FC;
+}
+
+#what h1{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #282938;
+opacity: 0.7;
+
+text-align: center;
+}
+
+#what h2{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+color: #282938;
+padding-top: 15px;
+padding-bottom: 15px;
+}
+
+#what p{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+color: #282938;
+opacity: 0.7;
+width: 800px;
+margin: 0 auto;
+padding-bottom: 25px;
+}
+
+#what div a{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#all div{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 50px;
+}
+#all div a{
+    text-decoration: none;
+    color: #282938;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+
+}
+
+#all div a:hover{
+    color: #2405F2;
+    transform: scale(1.3);
+}
+
+
+
+
+
+
+
+
+
+
+
+#figma{
+    justify-content: center;
+    padding-bottom: 80px;
+}
+
+#figma ul{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    width: 1500px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+
+#figma  img{
+    width: 720px;
+    height: 400px;
+}
+
+#figma li h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 38px;
+line-height: 56px;
+letter-spacing: 0%;
+color: #282938;
+padding-top: 10px;
+padding-bottom: 10px;
+}
+
+#figma p{
+font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: justify;
+width: 450px;
+padding-bottom: 10px;
+}
+
+#figma li a{
+    text-decoration:none;
+    color: #282938;
+    font-family: Poppins;
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+
+
+
+
+
+
+
+
+#build{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+#build h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+color: #282938;
+width: 800px;
+margin: 0 auto;
+}
+
+#build p{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+padding-top: 15px;
+padding-bottom: 25px;
+width: 600px;
+margin: 0 auto;
+}
+
+#build button{
+    padding: 10px 25px;
+    border-radius: 50px;
+    background:#FCD980;
+    border: none;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    width: 150px;
+    display: block;
+    margin: 0 auto;
+}
+#build button:hover{
+    transform: scale(1.2);
+    background: #1C1E53;
+    color: #FFFFFF;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#lets{
+    gap: 350px;
+    padding-top: 80px;
+    margin-bottom: 150px;
+    background: #1C1E53;
+    justify-content: center;
+    display: flex;
+}
+
+#lets .text{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #FFFFFF;
+opacity: 0.8;
+width: 350px;
+}
+
+#lets .navbar h4{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #000;
+}
+
+#lets .span h4{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #000;
+}
+
+#lets .box11{
+    display: flex;
+    background:#FCD980;   
+    padding: 20px;
+    gap: 40px;
+    width: 400px; 
+    margin-top: 100px;
+    position: relative;
+    /* z-index: 2; */
+}
+
+#lets div ul{
+    gap: 30px;
+    list-style: none;
+    display: flex;
+}
+
+#lets .box12 h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+line-height: 64px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+#lets .box12 p{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #FFFFFF;
+width: 500px;
+opacity: 0.8;
+}

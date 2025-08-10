@@ -1,0 +1,572 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    width: 100%;    
+}
+
+
+
+#header{
+    gap: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 80px;
+    background: #1C1E53;
+    z-index: 999;
+    position: static;
+    top: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+}
+
+#header ul{
+    position: relative;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#header ul li a{
+    text-decoration: none;
+    width: 20px;
+    height: 5px;
+    transition: 0.3s;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+ color: #BBBBCB;
+}
+#header li a:hover,
+#header li a.active{
+    color: #FFFFFF;
+    background: #1C1E53;
+    
+}
+
+#header ul li{
+    position: relative;
+    list-style: none;
+    padding: 0 20px;
+}
+
+#header ul li a:hover{
+    transform: scale(1.5);
+    background: #1C1E53;
+    color: #FFFFFF;
+}
+
+#header li a.active::after,
+#header li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background:#f7f6f9;
+    bottom: -2px;
+    left: 20px;
+    position: absolute;
+
+}
+
+#header ul li button{
+    padding: 10px 25px;
+    background: #1C1E53;
+    color: #FFF;
+    font-family: Poppins;
+font-weight: 500;
+border-radius: 55px;
+align-items: center;
+padding-top: -4px;
+border: 2px solid #4d4d52;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+}
+
+#header ul li button:hover{
+    background: #e7a412;
+    color: black;
+    transition: 0.3s;
+    box-shadow: 10px 10px 10px black;
+}
+
+
+
+
+
+
+#hero{
+    gap: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #1C1E53;
+    padding-top: 180px;
+    padding-bottom: 90px;
+}
+
+#hero h1{
+    width: 500px;
+font-family: Poppins;
+font-weight: 600;
+font-size: 54px;
+line-height: 74px;
+letter-spacing: 0%;
+
+color: #FFFFFF;
+}
+
+#hero div h2{
+    color: #FFFFFF;
+    opacity: 0.7;
+    width: 600px;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+padding-top: 30px;
+padding-bottom: 30px;
+
+}
+
+#hero button{
+    transition: 0.3s ease;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    background: #1C1E53;
+    color: #FFFFFF;
+font-weight: 600;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+}
+
+#hero button:hover{
+    background: #FCD980;
+    color: #1B1C2B;
+}
+
+#hero button img{
+    padding-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+#figma{
+    margin-top: 80px;
+}
+#figma .list .item h3{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 38px;
+line-height: 56px;
+letter-spacing: 0%;
+color: #282938;
+}
+
+#figma .list .item p{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+width: 180px;
+letter-spacing: 0%;
+color: #282938;
+opacity: 0.7;
+}
+
+#figma .list{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    list-style: none;
+    padding-right: 80px;
+}
+
+#figma .list .item{
+    border: none;
+    background: none;
+    gap: 30px;
+    width: 150px;
+    height: 40px;
+    padding: 50px;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+#figma .list .item:hover{
+    transform: scale(1.1);
+    width: 150px;
+    height: 40px;
+    
+}
+
+#figma h1{
+font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+padding-bottom: 25px;
+width: 650px;
+letter-spacing: 0%;
+display: flex;
+justify-content: center;
+text-align: center;
+color: #282938;
+margin: 0 auto;
+padding-top: 100px;
+padding-bottom: 40px;
+}
+
+#figma ul{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+
+#figma ul li{
+    width: 400px;
+    background: #f7f6f9;
+    padding: 50px;
+    border: 2px solid #1C1E53;
+    border-radius: 50px;
+}
+
+#figma ul li:hover{
+    transform: scale(1.2);
+    background: #ffffff;
+
+}
+
+#figma ul li h2{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+letter-spacing: 0%;
+color: #282938;
+}
+
+#figma ul li p{
+font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #282938;
+opacity: 0.7;
+width: 300px;
+}
+
+
+
+
+
+
+
+
+
+#page{
+    background: #EEF4FA;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    margin-top: 140px;
+}
+
+#page div{
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 80px;
+    padding-bottom: 50px;
+    align-items: center;
+}
+
+#page div:hover{
+    transform: scale(1.1);
+    background: #FCD9801A 10%;
+    padding: 20px;
+    width: 1500px;
+    margin: 0 auto;
+    border-radius: 55px;
+}
+
+#page div nav h2{
+    color: #282938;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+
+line-height: 28px;
+letter-spacing: 0%;
+}
+
+#page div nav h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 38px;
+line-height: 56px;
+letter-spacing: 0%;
+color: #282938;
+padding-top: 10px;
+padding-bottom: 10px;
+width: 500px;
+}
+
+#page div nav p{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #282938;
+opacity: 0.7;
+width: 650px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#fre{
+    gap:400px ;
+    display: flex;
+    justify-content: center;
+    padding-top: 180px;
+    padding-bottom: 180px;
+}
+
+#fre .navbar{
+    /* display: contents; */
+    justify-content: center;
+}
+#fre .navbar h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 40px;
+width: 350px;
+line-height: 56px;
+letter-spacing: 0%;
+color: #282938;
+}
+
+#fre .navbar h4{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 24px;
+margin-top: 40px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #2405F2;
+}
+
+
+
+/* Style the buttons that are used to open and close the accordion panel */
+.accordion {
+    font-size: 45px;
+  display: flex;
+  gap: 35px;
+  background-color: #FFFFFF;
+  color: #0c13d2;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+  align-items: center;
+}
+
+
+.accordion p{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 24px;
+line-height: 36px;
+letter-spacing: 0%;
+color: #282938;
+}
+.active, .accordion p:hover {
+  color: #FFFFFF;
+  width: 100%;
+  border-radius: 55px;
+}
+
+/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+.active, .accordion:hover {
+  background: #2a0aca;
+  color: #FFFFFF;
+  border-radius: 85px;
+  transition: 0.5s;
+}
+
+/* Style the accordion panel. Note: hidden by default */
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  display: none;
+  overflow: hidden;
+}
+.panel p{
+font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+}
+
+.accordion:after {
+  content: '\02795'; /* Unicode character for "plus" sign (+) */
+  font-size: 13px;
+  color: #777;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2796"; /* Unicode character for "minus" sign (-) */
+}
+
+
+.accordion:after {
+  content: '\02795'; /* Unicode character for "plus" sign (+) */
+  font-size: 13px;
+  color: #777;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2796"; /* Unicode character for "minus" sign (-) */
+}
+
+
+
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#lets{
+    gap: 350px;
+    padding-top: 80px;
+    margin-bottom: 150px;
+    background: #1C1E53;
+    justify-content: center;
+    display: flex;
+}
+
+#lets .text{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #FFFFFF;
+opacity: 0.8;
+width: 350px;
+}
+
+#lets .navbar h4{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #000;
+}
+
+#lets .span h4{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #000;
+}
+
+#lets .box11{
+    display: flex;
+    background:#FCD980;   
+    padding: 20px;
+    gap: 40px;
+    width: 400px; 
+    margin-top: 100px;
+    position: relative;
+    /* z-index: 2; */
+}
+
+#lets div ul{
+    gap: 30px;
+    list-style: none;
+    display: flex;
+}
+
+#lets .box12 h1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+line-height: 64px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+#lets .box12 p{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #FFFFFF;
+width: 500px;
+opacity: 0.8;
+}
